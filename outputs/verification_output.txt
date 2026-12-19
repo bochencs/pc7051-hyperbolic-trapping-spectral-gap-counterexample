@@ -1,0 +1,11 @@
+Lean (version 4.35.0, release-platform, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+'Plateau.no_uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.matching_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.trig_circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.matching_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.plateau_mode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Plateau.in_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+geometry OK
+transfer OK
+bounds OK

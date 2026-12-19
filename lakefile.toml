@@ -1,0 +1,11 @@
+name = "PC7051"
+version = "0.1.0"
+defaultTargets = ["PC7051"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "PC7051"
